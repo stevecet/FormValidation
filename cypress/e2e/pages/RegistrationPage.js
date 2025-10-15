@@ -31,5 +31,13 @@ export class RegistrationPage {
 
   clickOnSignUp() {
     ca.clickOnWebElement(this.signup_button_identifier);
+    cy.wait(1500)
+  }
+
+  checkTextIsVisible(value) {
+    ca.verifyWebElementIsVisible(value);
+  }
+  checkTextIsNotVisible(value) {
+    ca.verifyWebElementIsNotVisible(value);
   }
 }

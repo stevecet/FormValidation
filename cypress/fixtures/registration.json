@@ -6,9 +6,16 @@
     "payment_method": "card"
   },
   "incorrect_data": {
-    "name": "steve",
-    "number": "237-6791234",
+    "name": "",
+    "number": "2376791234",
     "date": "11/11/2025",
     "payment_method": "cash"
+  },
+  "validation_messages":{
+    "valid_name": "Looks good!",
+    "invalid_name": "Please enter your Contact name.",
+    "invalid_number": "Please provide your Contact number.",
+    "invalid_date": "Please provide valid Date.",
+    "invalid_payment_method": "Please select the Paymeny Method."
   }
 }
