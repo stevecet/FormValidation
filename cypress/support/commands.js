@@ -23,3 +23,14 @@
 //
 // -- This will overwrite an existing command --
 // Cypress.Commands.overwrite('visit', (originalFn, url, options) => { ... })
+import { RegistrationPage } from "../e2e/pages/RegistrationPage";
+
+const registration = new RegistrationPage();
+
+// Cypress.Commands.add('register', (name, number, pickup_date, payment_method) => {
+//   cy.get(registration.name_field_identifier).type(name);
+//   cy.get(registration.).type(number);
+//   cy.get('input[name=password]').type(pickup_date);
+//   cy.get('input[name=password]').type(payment_method);
+//   cy.get('button[type=submit]').click();
+// });

@@ -1,0 +1,14 @@
+{
+  "correct_data": {
+    "name": "steve",
+    "number": "237-6791234",
+    "date": "2025-11-11",
+    "payment_method": "card"
+  },
+  "incorrect_data": {
+    "name": "steve",
+    "number": "237-6791234",
+    "date": "11/11/2025",
+    "payment_method": "cash"
+  }
+}
